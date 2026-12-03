@@ -1,14 +1,14 @@
 # FridgeZen Privacy Policy
 
-**Effective date:** 30 November 2026
+**Effective date:** 3 December 2026
 
-**Status:** Draft pending confirmation of the developer's legal identity, privacy contact address and release-build data practices. Do not link this page as the final App Store privacy policy until those details are confirmed.
+[Version française](privacy-fr.html)
 
 ## Who is responsible
 
-FridgeZen is provided by **[developer / data controller legal name]**, based in Finland.
+FridgeZen is provided by **Matthieu Burleraux**, based in Finland.
 
-For privacy enquiries and requests, email **[privacy contact email]**.
+For privacy enquiries and requests, email **fridgezen.app@gmail.com**.
 
 ## Information you enter
 
@@ -22,9 +22,17 @@ FridgeZen stores app information on your device. Inventory information can be sy
 
 If you share a household inventory, invited participants can access the shared inventory. Invite only people you trust, as information may be visible on other participants' devices.
 
-**In public version 1.7, shopping lists and Always in Stock settings remain local to each device; they are not shared household shopping lists.** Moving shopping-list items into the inventory can still affect a shared inventory.
+**In version 2.0, your shopping list and Always in Stock products are shared with your household through iCloud, like your inventory. Reminder settings and barcodes you add food under stay on your device; they are not shared or synchronized.**
 
 Apple may also process relevant data as part of iCloud, device backups and App Store distribution under its own policies: [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+
+## Barcode scanning and product lookup
+
+When you tap the scan button, FridgeZen uses your camera only to read a barcode on your device; no images are stored or sent. When you scan or type a barcode that FridgeZen hasn't seen on your device before and ask it to look it up, FridgeZen sends that barcode to Open Food Facts (openfoodfacts.org), a free, open food-product database run by the non-profit association Open Food Facts (France), to get the product's name and category. Only the barcode is sent, together with the app's name and version; your inventory, household and iCloud data are not sent. As with any internet request, Open Food Facts also receives your device's IP address. According to its privacy policy, it keeps access logs, including IP addresses, for up to three years for security, technical analyses and popularity measurement, and does not share personal data for commercial purposes. See the [Open Food Facts privacy policy](https://world.openfoodfacts.org/privacy). FridgeZen itself does not receive or keep your lookups. Barcodes you add food under are remembered only on your device. Product data from Open Food Facts is available under the Open Database License.
+
+## Exporting your inventory
+
+If you export your inventory as a CSV or JSON file, the file is created on your device and goes only where you choose to send or save it.
 
 ## Support communications and hosting
 
@@ -36,7 +44,7 @@ This policy is published through GitHub, which may collect technical data when y
 
 Inventory information remains on your device and, where iCloud synchronization is used, may remain in iCloud until it is deleted through the applicable app or Apple account controls. Deletion may not immediately remove copies in backups, synchronization records, or other household members' devices.
 
-Support correspondence is retained only as reasonably necessary to handle enquiries and applicable obligations. Specific storage and deletion behavior should be confirmed against the release app.
+Support correspondence is retained only as reasonably necessary to handle enquiries and applicable obligations.
 
 ## Your choices and rights
 
@@ -46,9 +54,9 @@ Where GDPR applies, you may have rights to request access, correction, erasure, 
 
 ## Legal basis and international processing
 
-Where the GDPR applies, processing to deliver requested app functionality may rely on performance of a contract; support and security processing may rely on legitimate interests, and legal obligations may require additional processing. This description must be reviewed against the developer's actual practices.
+Where the GDPR applies, processing to deliver requested app functionality may rely on performance of a contract; support and security processing may rely on legitimate interests, and legal obligations may require additional processing. Barcode lookups are made at your request to provide the feature you asked for.
 
-Apple and GitHub may process information in other countries under their respective privacy arrangements.
+Apple, GitHub and Open Food Facts (France) may process information in other countries under their respective privacy arrangements.
 
 ## Security and children
 
@@ -57,7 +65,3 @@ FridgeZen uses platform-provided storage and access mechanisms; no technical sys
 ## Changes
 
 This policy may be updated as features or data practices change. Material changes will be reflected in an updated effective date.
-
----
-
-**Before publication as a final policy:** verify the data-collection and SDK statements against the distributed 1.7 build, confirm the controller and contact details, confirm retention/deletion behavior and align the App Store privacy disclosures.
